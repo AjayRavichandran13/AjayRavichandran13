@@ -69,4 +69,61 @@ I use Claude plugins to turn my team's event playbooks into repeatable workflows
 - **The flagship summit is a brand expense,** so field ROI is shown with and without it.
 - **Optimize spend, don't slash it.** Trim a weak channel without starving the strong ones.
 
+## Event Operations Master App and Stakeholder Management
+
+
+One system that runs a field event from first registration to pipeline. Built so a small team can run many events without losing a lead, a reminder or a handoff.
+
+**Design principles**
+- **The app is the master record.** Sheets stay as working views, synced both ways.
+- **Humans approve, agents prepare.** Enrichment and checks are automated; who gets a seat is a human call.
+- **Every lead carries its context.** Customer, open deal, past no-show and ICP fit are visible before anyone acts.
+- **Hosted events and trade shows are tracked separately.** One controls the guest list, the other doesn't.
+
+| Module | What it does | Why it matters |
+|---|---|---|
+| Event record | Name, city, date, type, owner, partner and campaign label, linked to the planner and registration sheet | One place to answer "what's the status of this event?" |
+| Project planning | Dinner and trade show planners inside the app, synced both ways with Google Sheets | Teams keep working in Sheets; leadership sees live status |
+| Registration sync | Every form registration lands in the event's registration sheet automatically | No manual exports, no missed sign-ups |
+| Lead enrichment | Agent adds title, LinkedIn and company data, checks the CRM (customer, open deal, past no-show), flags ICP fit | Approvals take seconds, not research time |
+| Approval queue | Approve, waitlist or reject, with a backup approver | The room stays curated even when the owner is travelling |
+| Invites | Confirmation and calendar invite from the team mailbox; RSVP replies tracked automatically | Attendance intent is known, not guessed |
+| RSVP reminders | T-14 and T-7 nudges to non-responders; T-2 and day-of logistics to confirmed guests | Lifts show rate without manual chasing |
+| Campaign tracking | Campaign membership updates on registration and flips to Attended after the event | Clean attribution from invite to pipeline |
+| Pipeline dashboard | Quarterly SQL pace against plan | Shows early whether the calendar is working |
+
+## Project planners
+
+### Hosted dinner planner
+
+| When | Stage | What happens |
+|---|---|---|
+| T-8w | Plan | Lock venue, speaker and sales partners; build the landing page and lead list |
+| T-6w | Promote | Outreach starts across email, LinkedIn and sales |
+| T-4w | Pace check 1 | Registrations against plan; add channels if behind |
+| T-2w | Pace check 2 | Final push; confirm the guest mix and seating |
+| T-14 / T-7 | Remind | RSVP nudges to anyone who hasn't replied |
+| T-2 / Day-of | Logistics | Venue, timing and parking notes to confirmed guests |
+| Day-of | Run | Arrival, session, tables, capture notes per guest |
+| D+1 | Handoff | Attendee notes and context into the CRM for sales |
+| D+14 | Follow up | Second touch to attendees and no-shows |
+| D+90 | Reheat | Re-engage anyone without a next step |
+
+Side tabs: **Email plan** (every send, owner and date) and **Venue checklist** (full cost estimate, A/V, access, capacity).
+
+### Trade show planner
+
+| When | Track | What happens |
+|---|---|---|
+| T-10w | Long-lead logistics | Passes, hotels and travel booked |
+| T-6w | Strategy and creative | Booth activation plan, messaging and session locked |
+| T-6w to T-4w | Procurement | Swag ordered, shipping booked to the venue |
+| T-4w | Pipeline | Target account and attendee lead list delivered to sales |
+| T-3w | Pipeline | Sales starts pre-booking meetings from the list |
+| D-1 | Setup | Booth build, kit check, team briefing |
+| Show days | Run | Scans with notes, demos, meetings, social coverage |
+| Post-event | Follow up | Thank-you to every scan, content touch, then sales sequences by buying signal |
+
+Side tabs: **D-1 checklist**, **Swag** (tiered by conversation quality), **Sponsorship** (what's included, deadlines), **Competitors** (who's there, their sessions) and **Social** (posts during and after the show).
+
 Reach me on [https://www.linkedin.com/in/ajay-ravichandran/].
